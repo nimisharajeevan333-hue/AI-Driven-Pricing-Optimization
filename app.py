@@ -50,3 +50,7 @@ input_df = pd.DataFrame([input_data])
 if st.button("📈 Predict Optimal Price"):
     prediction = model.predict(input_df)
     st.success(f"✅ Predicted Price: ₹ {round(prediction[0], 2)}")
+
+    
+
+
